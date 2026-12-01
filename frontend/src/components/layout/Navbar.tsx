@@ -1,4 +1,4 @@
-import { Menu, Shield } from 'lucide-react';
+import { Menu } from 'lucide-react';
 import { useAuth } from '../../context/AuthContext';
 import { RoleBadge } from '../common/Badge';
 
@@ -28,10 +28,10 @@ export function Navbar({ onOpenMenu, title }: NavbarProps) {
 
       {user && (
         <div className="flex items-center gap-3">
-          <div className="hidden items-center gap-1.5 rounded-full border border-emerald-200 bg-emerald-50 px-3 py-1 text-xs font-medium text-emerald-700 sm:flex">
+          {/* <div className="hidden items-center gap-1.5 rounded-full border border-emerald-200 bg-emerald-50 px-3 py-1 text-xs font-medium text-emerald-700 sm:flex">
             <Shield className="h-3.5 w-3.5" />
             In-Memory JWT + HttpOnly Cookie
-          </div>
+          </div> */}
           <div className="flex items-center gap-2">
             <div className="flex h-8 w-8 items-center justify-center rounded-full bg-indigo-100 text-xs font-bold text-indigo-700">
               {user.name
